@@ -1,0 +1,82 @@
+
+body,html {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+ align-items: center;
+ background-color: antiquewhite;
+ font-family: sans-serif;
+}
+
+.container {
+ background-color: aliceblue;
+ border-radius: 20px;
+ box-shadow: 0 4px 12px rgba(0,0,0, 0.1);
+ width: 100vw;
+ max-width: 500px;
+ margin:auto;
+ padding: 10px;
+ background-color: rgb(79, 79, 140);
+ color: blanchedalmond;
+}
+.form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.caption {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: cursive;
+}
+
+.newtodo {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid red;
+  font-family: cursive;
+  font-size: 1.1rem;
+  background-color: lightgreen;
+}
+
+.create {
+  cursor:pointer;
+  font-family: cursive;
+}
+
+.todos{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 6px 0;
+  padding: 10px;
+  border: 1px solid blue;
+  border-radius: 6px;
+  font-family: cursive;
+  font-size: 1rem;
+
+}
+
+.button_update{
+  cursor: pointer;
+  font-family: cursive;
+}
+
+.button_delete{
+  cursor: pointer;
+  font-family: cursive;
+}
+
+.create{
+  cursor: pointer;
+  font-family: cursive;
+  background-color: orangered;
+}
+.fa-trash{
+  font-size: 1.17rem;
+  color: rgb(223, 37, 37);
+}
