@@ -17,7 +17,7 @@ body,html {
  max-width: 500px;
  margin:auto;
  padding: 10px;
- background-color: rgb(79, 79, 140);
+ background-color: rgb(79, 112, 140);
  color: blanchedalmond;
 }
 .form {
@@ -54,7 +54,7 @@ body,html {
   align-items: center;
   margin: 6px 0;
   padding: 10px;
-  border: 1px solid blue;
+  border: 2px solid rgb(5, 18, 23);
   border-radius: 6px;
   font-family: cursive;
   font-size: 1rem;
